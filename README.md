@@ -28,7 +28,7 @@
 - 💬 Ask me about **React, Java, C#, Node.js, and System Architecture**  
 - 📫 How to reach me: [Email](mailto:akshaykumarpatil33@gmail.com) | [LinkedIn](https://linkedin.com/in/akshaykumarpatil)
 - 🔗 [Portfolio](https://akshaykumarpatil.vercel.app/)  
-- 📄 [Resume](https://drive.google.com/file/d/15cxaKWdq-Q63afpvuMqPUvTW3Goo7CR1/view?usp=sharing)
+- 📄 [Resume](https://drive.google.com/file/d/1wWvyQX55wUjSN12v5vr7u4u9l0l8sRnh/view?usp=sharing)
 
 ```javascript
 const akshay = {
