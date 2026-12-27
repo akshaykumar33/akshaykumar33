@@ -27,7 +27,7 @@
 - 🔭 Working on scalable web applications and microservices architecture
 - 💬 Ask me about **React, Java, C#, Node.js, and System Architecture**  
 - 📫 How to reach me: [Email](mailto:akshaykumarpatil33@gmail.com) | [LinkedIn](https://linkedin.com/in/akshaykumarpatil)
-- 🔗 [Portfolio](https://portfolio-ashen-eight-55.vercel.app/)  
+- 🔗 [Portfolio](https://akshaykumarpatil.vercel.app/)  
 - 📄 [Resume](https://drive.google.com/file/d/15cxaKWdq-Q63afpvuMqPUvTW3Goo7CR1/view?usp=sharing)
 
 ```javascript
